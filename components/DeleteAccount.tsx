@@ -4,9 +4,6 @@ import { FormEvent, useState } from 'react'
 import emailjs from '@emailjs/browser'
 import { FiAlertTriangle, FiCheckCircle, FiTrash2 } from 'react-icons/fi'
 import Link from 'next/link'
-import { Luckiest_Guy } from 'next/font/google'
-
-const luckiest = Luckiest_Guy({ subsets: ['latin'], weight: ['400'] })
 
 export default function DeleteAccount() {
     const [status, setStatus] = useState<{ type: 'success' | 'error'; message: string } | null>(null)
@@ -54,7 +51,7 @@ export default function DeleteAccount() {
         <main className="bg-white dark:bg-slate-700 w-full min-h-[36rem] rounded-3xl mt-2 p-7 md:p-14 overflow-hidden overflow-y-auto hover:shadow-lg duration-700">
             <div className="flex items-center gap-3">
                 <FiTrash2 className="text-red-500" size={30} aria-hidden="true" />
-                <h1 className={`font-bold text-3xl md:text-4xl ${luckiest.className}`}>Delete account</h1>
+                <h1 className="font-bold text-3xl md:text-4xl">Delete account</h1>
             </div>
 
             <p className="mt-4">

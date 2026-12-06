@@ -1,12 +1,10 @@
-import { Luckiest_Guy } from 'next/font/google'
 import { FiDroplet, FiDownloadCloud, FiFacebook, FiGithub, FiLinkedin, FiTwitter } from 'react-icons/fi'
 import Link from "next/link";
-const luckiest = Luckiest_Guy({ subsets: ['latin'], weight: ['400'] })
 
 export default function About() {
     return (
         <main className='bg-white dark:bg-slate-700 w-full h-[36rem] rounded-3xl mt-2 p-7 md:p-14 overflow-hidden overflow-y-auto lg:overflow-y-hidden hover:overflow-y-auto hover:shadow-lg duration-700'>
-            <h1 className={`capitalize font-bold text-4xl flex items-center gap-3 ${luckiest.className}`}>About Me <span className="text-6xl"></span></h1>
+            <h1 className="capitalize font-bold text-4xl flex items-center gap-3">About Me <span className="text-6xl"></span></h1>
             <p className="mt-4">Welcome to my portfolio! I&apos;m a dynamic software developer specializing in React, Next.js, React Native. My journey is a fusion of innovation and expertise. Beyond tech skills, I&apos;m a dedicated mentor fostering collaborative learning, a Business Management Consultant/Managerial Leader, Data Analyst specialist/Budding Researcher to identify and solve complex businesses.</p>
 
             <div className="icons flex gap-3 mt-3 lg:hidden">

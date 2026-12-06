@@ -1,14 +1,12 @@
-import { Luckiest_Guy } from 'next/font/google'
 import Image from 'next/image'
 import Link from 'next/link'
 import { FiGithub, FiLink2, FiPocket } from 'react-icons/fi'
-const luckiest = Luckiest_Guy({ subsets: ['latin'], weight: ['400'] })
 
 const Work = () => {
     return (
         <main className='bg-white dark:bg-slate-700 w-full h-[36rem] rounded-3xl mt-2 p-7 md:p-14 overflow-hidden overflow-y-auto lg:overflow-y-hidden hover:overflow-y-auto hover:shadow-lg duration-700'>
             <div className='flex gap-4 items-center'>
-                <h1 className={`capitalize font-bold text-4xl flex items-center gap-3 ${luckiest.className}`}>Portfolio <span className="text-5xl"></span></h1>
+                <h1 className="capitalize font-bold text-4xl flex items-center gap-3">Portfolio <span className="text-5xl"></span></h1>
                 <hr className="w-[50rem]" />
             </div>
 

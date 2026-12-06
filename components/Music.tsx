@@ -1,13 +1,11 @@
 'use client'
 
-import { Luckiest_Guy } from 'next/font/google'
 import Image from 'next/image'
 import Link from 'next/link'
 import { useRef, useState } from 'react'
 import { FiDownloadCloud, FiLink2, FiMusic, FiPlay, FiStopCircle } from 'react-icons/fi'
 import Lottie from 'lottie-react'
 import pausebutton from '@/animations/pausebutton.json'
-const luckiest = Luckiest_Guy({ subsets: ['latin'], weight: ['400'] })
 
 const Music = () => {
     const believe = useRef<any>()
@@ -23,7 +21,7 @@ const Music = () => {
         <>
             <main className='bg-white dark:bg-slate-700 w-full h-[36rem] rounded-3xl mt-2 p-7 md:p-14 overflow-hidden overflow-y-auto lg:overflow-y-hidden hover:overflow-y-auto hover:shadow-lg duration-700'>
                 <div className='flex gap-4 items-center'>
-                    <h1 className={`capitalize font-bold text-4xl flex items-center gap-3 ${luckiest.className}`}>My Songs <span className="text-5xl"></span></h1>
+                    <h1 className="capitalize font-bold text-4xl flex items-center gap-3">My Songs <span className="text-5xl"></span></h1>
                     <hr className="w-[50rem]" />
                 </div>
 

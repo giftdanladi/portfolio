@@ -1,10 +1,8 @@
 'use client'
 
-import { Luckiest_Guy } from 'next/font/google'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect } from 'react'
-const luckiest = Luckiest_Guy({ subsets: ['latin'], weight: ['400'] })
 import { FiBriefcase, FiFileText, FiHome, FiMessageCircle, FiMusic } from 'react-icons/fi'
 import { IoGlassesOutline, IoGlasses } from 'react-icons/io5'
 import { ToastContainer } from "react-toastify";

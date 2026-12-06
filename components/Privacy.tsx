@@ -1,4 +1,3 @@
-import { Luckiest_Guy } from 'next/font/google'
 import { 
     FiLock, 
     FiShield, 
@@ -7,13 +6,11 @@ import {
 } from 'react-icons/fi'
 import Link from "next/link";
 
-const luckiest = Luckiest_Guy({ subsets: ['latin'], weight: ['400'] })
-
 export default function PrivacyPolicy() {
     return (
         <main className='bg-white dark:bg-slate-700 w-full min-h-[36rem] rounded-3xl mt-2 p-7 md:p-14 overflow-hidden overflow-y-auto hover:shadow-lg duration-700'>
             
-            <h1 className={`capitalize font-bold text-4xl flex items-center gap-3 ${luckiest.className}`}>
+            <h1 className="capitalize font-bold text-4xl flex items-center gap-3">
                 Privacy Policy
             </h1>
 

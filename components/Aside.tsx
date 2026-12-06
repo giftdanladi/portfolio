@@ -1,8 +1,6 @@
 import Image from "next/image";
 import { FiDownloadCloud, FiFacebook, FiGithub, FiLinkedin, FiMail, FiMapPin, FiPhone, FiInstagram } from 'react-icons/fi'
-import { Luckiest_Guy } from 'next/font/google'
 import Link from "next/link";
-const luckiest = Luckiest_Guy({ subsets: ['latin'], weight: ['400'] })
 
 export default function Aside() {
     return (

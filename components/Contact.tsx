@@ -4,9 +4,7 @@ import React, { FormEventHandler, useRef, useState } from 'react';
 import emailjs from '@emailjs/browser';
 
 import { FiMail, FiPhoneCall } from "react-icons/fi"
-import { Luckiest_Guy } from 'next/font/google'
 import Alert from './Alert';
-const luckiest = Luckiest_Guy({ subsets: ['latin'], weight: ['400'] })
 
 const Contact = () => {
     const form = useRef<any>();
@@ -31,7 +29,7 @@ const Contact = () => {
             { alertState && <Alert message='Message sent successfully' alertState={alertState} setAlertState={setAlertState} /> }
 
             <div className='flex gap-4 items-center'>
-                <h1 className={`capitalize font-bold text-4xl flex items-center gap-3 ${luckiest.className}`}>Contact <span className="text-5xl"></span></h1>
+                <h1 className="capitalize font-bold text-4xl flex items-center gap-3">Contact <span className="text-5xl"></span></h1>
                 <hr className="w-[50rem]" />
             </div>
 
