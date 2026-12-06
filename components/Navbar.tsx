@@ -1,11 +1,10 @@
 'use client'
 
-import { Luckiest_Guy, Pacifico } from 'next/font/google'
+import { Luckiest_Guy } from 'next/font/google'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect } from 'react'
 const luckiest = Luckiest_Guy({ subsets: ['latin'], weight: ['400'] })
-const pacifico = Pacifico({ subsets: ['latin'], weight: ['400'] })
 import { FiBriefcase, FiFileText, FiHome, FiMessageCircle, FiMusic } from 'react-icons/fi'
 import { IoGlassesOutline, IoGlasses } from 'react-icons/io5'
 import { ToastContainer } from "react-toastify";
@@ -23,7 +22,7 @@ const Navbar = () => {
         <ToastContainer />
             <main>
                 <section className="w-full flex justify-between">
-                    <h1 className={`text-3xl ${pacifico.className}`}>Gift <span className='text-orange-500'>Danladi</span></h1>
+                    <h1 className="text-3xl font-[cursive]">Gift <span className='text-orange-500'>Danladi</span></h1>
                     <Link href={'/privacy-policy'} className="theme bg-[#EBF2FA] dark:bg-slate-700 w-10 h-10 rounded-full flex justify-center items-center border-2 border-gray-200 dark:border-gray-500 cursor-pointer">
                         {/* <span className='text-2xl hover:animate-pulse hover:-skew-y-6 transition duration-500 hover:scale-125'>🕶️</span> */}
                         <IoGlasses className='text-2xl hover:animate-pulse hover:-skew-y-6 transition duration-500 hover:scale-125 dark:text-white' />

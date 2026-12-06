@@ -1,4 +1,4 @@
-import { Luckiest_Guy, Pacifico } from 'next/font/google'
+import { Luckiest_Guy } from 'next/font/google'
 import { FiPocket } from 'react-icons/fi'
 const luckiest = Luckiest_Guy({ subsets: ['latin'], weight: ['400'] })
 
